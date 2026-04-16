@@ -24,8 +24,8 @@ public class NurseLoginTest extends BaseClass {
 	@Test(groups = {"login"})
 	
 	public void testValidLogin() {
-		String email= "Nurse83793@iorbitteam813038.testinator.email";
-		String pass = "983597898";
+		String email= "Nurse58412@iorbitteam813038.testinator.email";
+		String pass = "460147581";
 		//driver.executeScript("mobile: setOrientation", Map.of("orientation", "LANDSCAPE"));
 		try {
 			loginPage.login(email, pass);

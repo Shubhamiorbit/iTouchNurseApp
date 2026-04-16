@@ -26,6 +26,7 @@ public class BaseClass {
 		@BeforeTest
 		public void setup() throws MalformedURLException {
 			ExtentSparkReporter spark = new ExtentSparkReporter("target/ExtentReport.html");
+			  
 			extent = new ExtentReports();
 			extent.attachReporter(spark);
 			Pages.deviceutils deviceutils = new deviceutils();

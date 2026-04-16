@@ -11,7 +11,7 @@ import okhttp3.OkHttpClient;
 import okhttp3.Request;
 import okhttp3.Response;
 
-public class OTPClass {
+public class OTPClassNurse {
 
 	private static final String API_TOKEN = "7d51e00aa4de43ebb373c10b50d33994";
     private static final String DOMAIN = "private";
@@ -19,7 +19,7 @@ public class OTPClass {
 
     //it will wait 20 seconds for getting the latest OTP
     public static String fetchLatestOTP() throws Exception {
-        String inboxName = "Nurse83793";
+        String inboxName = "Nurse58412";
         long latestSeenTime = 0;
         String otp = null;
 

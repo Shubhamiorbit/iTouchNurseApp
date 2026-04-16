@@ -22,7 +22,7 @@ public class AdmissionPatient extends BaseClass{
 		PageFactory.initElements(new AppiumFieldDecorator(driver, Duration.ofSeconds(5)), this);
 	}
 	
-	@AndroidFindBy(xpath="//com.horcrux.svg.SvgView/com.horcrux.svg.GroupView/com.horcrux.svg.GroupView[1]/com.horcrux.svg.RectView[1]")
+	@AndroidFindBy(xpath="//com.horcrux.svg.SvgView/com.horcrux.svg.GroupView/com.horcrux.svg.GroupView[5]/com.horcrux.svg.RectView[1]")
 	public WebElement bedselection;
 	
 	@AndroidFindBy(accessibility="Confirm")

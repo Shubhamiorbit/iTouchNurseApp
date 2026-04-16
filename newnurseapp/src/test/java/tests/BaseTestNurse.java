@@ -8,7 +8,7 @@ import com.aventstack.extentreports.ExtentReports;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 
 
-public class BaseTest {
+public class BaseTestNurse {
 		protected static ExtentReports extent;
 		
 		@BeforeSuite

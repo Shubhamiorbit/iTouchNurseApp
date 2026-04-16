@@ -14,10 +14,10 @@ import org.testng.annotations.Test;
 import com.aventstack.extentreports.Status;
 
 import Pages.BaseClass;
-import Pages.OTPClass;
+import Pages.OTPClassNurse;
 import io.appium.java_client.HidesKeyboard;
 
-public class OTPTest extends BaseClass {
+public class OTPTestNurse extends BaseClass {
 	
 	
 	@BeforeTest
@@ -28,7 +28,7 @@ public class OTPTest extends BaseClass {
 	@Test
 	
 	public void enterOTPTest() throws Exception {
-		String otp = OTPClass.fetchLatestOTP();
+		String otp = OTPClassNurse.fetchLatestOTP();
 		Assert.assertNotNull(otp, "OTP should not be null");
 		test.log(Status.INFO, "Waiting for OTP input fields....");
 		

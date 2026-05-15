@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>0/1/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>0/0/1</td>
 </tr><tr>
-<td>Started on:</td><td>Thu Apr 09 15:25:13 IST 2026</td>
+<td>Started on:</td><td>Wed May 13 17:37:32 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>15 seconds (15837 ms)</td>
+<tr><td>Total time:</td><td>0 seconds (850 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -68,7 +68,98 @@ function toggleAllBoxes() {
 </table><p/>
 <small><i>(Hover the method name to see the test class name)</i></small><p/>
 <table width='100%' border='1' class='invocation-failed'>
-<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.NurseLoginTest.setup()'><b>setup</b><br>Test class: tests.NurseLoginTest</td>
+<td><div><pre>java.lang.NoClassDefFoundError: Pages/deviceutils
+	at Pages.BaseClass.setup(BaseClass.java:32)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:657)
+	at org.testng.TestRunner.beforeRun(TestRunner.java:646)
+	at org.testng.TestRunner.run(TestRunner.java:612)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ClassNotFoundException: Pages.deviceutils
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520)
+	... 25 more
+</pre></div><a href='#' onClick='toggleBox("stack-trace931496835", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace931496835'><pre>java.lang.NoClassDefFoundError: Pages/deviceutils
+	at Pages.BaseClass.setup(BaseClass.java:32)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:657)
+	at org.testng.TestRunner.beforeRun(TestRunner.java:646)
+	at org.testng.TestRunner.run(TestRunner.java:612)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ClassNotFoundException: Pages.deviceutils
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520)
+	... 25 more
+</pre></div></td>
+<td>0</td>
+<td>tests.NurseLoginTest@63475ace</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.NurseLoginTest.initPage()'><b>initPage</b><br>Test class: tests.NurseLoginTest</td>
+<td></td>
+<td>0</td>
+<td>tests.NurseLoginTest@63475ace</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
 <tr><td><b>Test method</b></td>
 <td><b>Attribute(s)</b></td>
 <td width="30%"><b>Exception</b></td>
@@ -77,41 +168,19 @@ function toggleAllBoxes() {
 </tr>
 <tr>
 <td title='tests.NurseLoginTest.testValidLogin()'><b>testValidLogin</b><br>Test class: tests.NurseLoginTest</td>
-<td><div><pre>org.openqa.selenium.UnsupportedCommandException: Unsupported execute method &apos;mobile: setOrientation&apos;, did you mean &apos;mobile: setGeolocation&apos;? Make sure the installed AndroidUiautomator2Driver is up-to-date. Execute methods available in the current driver version are: mobile: setGeolocation, mobile: getGeolocation, mobile: getNotifications, mobile: resetGeolocation, mobile: startActivity, mobile: setConnectivity, mobile: scheduleAction, mobile: setClipboard, mobile: getPermissions, mobile: deleteFile, mobile: terminateApp, mobile: startService, mobile: stopService, mobile: getContexts, mobile: getConnectivity, mobile: setUiMode, mobile: sensorSet, mobile: getCurrentActivity, mobile: getCurrentPackage, mobile: openNotifications, mobile: screenshots, mobile: getClipboard, mobile: getDeviceTime, mobile: queryAppState, mobile: activateApp, mobile: getUiMode, mobile: sendTrimMemory, mobile: getSystemBars, mobile: statusBar, mobile: sendSms, mobile: gsmSignal, mobile: powerCapacity, mobile: getAppStrings, mobile: swipeGesture, mobile: scrollBackTo, mobile: deepLink, mobile: batteryInfo, mobile: deviceInfo, mobile: getActionHistory, mobile: unscheduleAction, mobile: shell, mobile: performEditorAction, mobile: startScreenStreaming, mobile: stopScreenStreaming, mobile: listSms, mobile: isAppInstalled, mobile: removeApp, mobile: installApp, mobile: clearApp, mobile: broadcast, mobile: deviceidle, mobile: bluetooth, mobile: isGpsEnabled, mobile: fingerprint, mobile: networkSpeed, mobile: dragGesture, mobile: flingGesture, mobile: clickGesture, mobile: scrollGesture, mobile: scroll, mobile: acceptAlert, mobile: type, mobile: pressKey, mobile: changePermissions, mobile: pushFile, mobile: pullFile, mobile: backgroundApp, mobile: unlock, mobile: isLocked, mobile: hideKeyboard, mobile: isKeyboardShown, mobile: nfc, mobile: toggleGps, mobile: getDisplayDensity, mobile: gsmCall, mobile: gsmVoice, mobile: powerAc, mobile: pinchOpenGesture, mobile: viewportRect, mobile: dismissAlert, mobile: pullFolder, mobile: lock, mobile: refreshGpsCache, mobile: getPerformanceData, mobile: longClickGesture, mobile: viewportScreenshot, mobile: startLogsBroadcast, mobile: stopLogsBroadcast, mobile: pinchCloseGesture, mobile: replaceElementValue, mobile: doubleClickGesture, mobile: execEmuConsoleCommand, mobile: getPerformanceDataTypes, mobile: installMultipleApks, mobile: startMediaProjectionRecording, mobile: stopMediaProjectionRecording, mobile: injectEmulatorCameraImage, mobile: isMediaProjectionRecordingRunning
-Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.2&apos;
-Driver info: io.appium.java_client.android.AndroidDriver
-Command: [01ef0b93-a0f1-44a4-a897-be039e83d505, executeScript {script=mobile: setOrientation, args=[{orientation=LANDSCAPE}]}]
-Capabilities {appium:adbExecTimeout: 120000, appium:app: D:\iTouchNurseApp\newnursea..., appium:appActivity: com.itouchnurseapps.MainAct..., appium:appPackage: com.itouchnurseapps, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 120000, app: D:\iTouchNurseApp\newnursea..., autoGrantPermissions: true, automationName: UiAutomator2, deviceName: emulator-5554, disableWindowAnimation: true, ignoreHiddenApiPolicyError: true, newCommandTimeout: 600, noReset: false, platformName: ANDROID, skipDeviceInitialization: false, skipServerInstallation: false, udid: emulator-5554, uiautomator2ServerInstallTimeout: 120000, uiautomator2ServerLaunchTimeout: 120000, waitForIdleTimeout: 10000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableWindowAnimation: true, appium:ignoreHiddenApiPolicyError: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 600, appium:noReset: false, appium:pixelRatio: 2.625, appium:platformVersion: 13, appium:skipDeviceInitialization: false, appium:skipServerInstallation: false, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:udid: emulator-5554, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:waitForIdleTimeout: 10000, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: 01ef0b93-a0f1-44a4-a897-be039e83d505
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
-	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:475)
-	at tests.NurseLoginTest.testValidLogin(NurseLoginTest.java:29)
+<td><div><pre>java.lang.NoClassDefFoundError: Pages/deviceutils
+	at Pages.BaseClass.setup(BaseClass.java:32)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:657)
+	at org.testng.TestRunner.beforeRun(TestRunner.java:646)
+	at org.testng.TestRunner.run(TestRunner.java:612)
 	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
 	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
 	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
@@ -125,42 +194,25 @@ Session ID: 01ef0b93-a0f1-44a4-a897-be039e83d505
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</pre></div><a href='#' onClick='toggleBox("stack-trace40177529", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace40177529'><pre>org.openqa.selenium.UnsupportedCommandException: Unsupported execute method &apos;mobile: setOrientation&apos;, did you mean &apos;mobile: setGeolocation&apos;? Make sure the installed AndroidUiautomator2Driver is up-to-date. Execute methods available in the current driver version are: mobile: setGeolocation, mobile: getGeolocation, mobile: getNotifications, mobile: resetGeolocation, mobile: startActivity, mobile: setConnectivity, mobile: scheduleAction, mobile: setClipboard, mobile: getPermissions, mobile: deleteFile, mobile: terminateApp, mobile: startService, mobile: stopService, mobile: getContexts, mobile: getConnectivity, mobile: setUiMode, mobile: sensorSet, mobile: getCurrentActivity, mobile: getCurrentPackage, mobile: openNotifications, mobile: screenshots, mobile: getClipboard, mobile: getDeviceTime, mobile: queryAppState, mobile: activateApp, mobile: getUiMode, mobile: sendTrimMemory, mobile: getSystemBars, mobile: statusBar, mobile: sendSms, mobile: gsmSignal, mobile: powerCapacity, mobile: getAppStrings, mobile: swipeGesture, mobile: scrollBackTo, mobile: deepLink, mobile: batteryInfo, mobile: deviceInfo, mobile: getActionHistory, mobile: unscheduleAction, mobile: shell, mobile: performEditorAction, mobile: startScreenStreaming, mobile: stopScreenStreaming, mobile: listSms, mobile: isAppInstalled, mobile: removeApp, mobile: installApp, mobile: clearApp, mobile: broadcast, mobile: deviceidle, mobile: bluetooth, mobile: isGpsEnabled, mobile: fingerprint, mobile: networkSpeed, mobile: dragGesture, mobile: flingGesture, mobile: clickGesture, mobile: scrollGesture, mobile: scroll, mobile: acceptAlert, mobile: type, mobile: pressKey, mobile: changePermissions, mobile: pushFile, mobile: pullFile, mobile: backgroundApp, mobile: unlock, mobile: isLocked, mobile: hideKeyboard, mobile: isKeyboardShown, mobile: nfc, mobile: toggleGps, mobile: getDisplayDensity, mobile: gsmCall, mobile: gsmVoice, mobile: powerAc, mobile: pinchOpenGesture, mobile: viewportRect, mobile: dismissAlert, mobile: pullFolder, mobile: lock, mobile: refreshGpsCache, mobile: getPerformanceData, mobile: longClickGesture, mobile: viewportScreenshot, mobile: startLogsBroadcast, mobile: stopLogsBroadcast, mobile: pinchCloseGesture, mobile: replaceElementValue, mobile: doubleClickGesture, mobile: execEmuConsoleCommand, mobile: getPerformanceDataTypes, mobile: installMultipleApks, mobile: startMediaProjectionRecording, mobile: stopMediaProjectionRecording, mobile: injectEmulatorCameraImage, mobile: isMediaProjectionRecordingRunning
-Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.2&apos;
-Driver info: io.appium.java_client.android.AndroidDriver
-Command: [01ef0b93-a0f1-44a4-a897-be039e83d505, executeScript {script=mobile: setOrientation, args=[{orientation=LANDSCAPE}]}]
-Capabilities {appium:adbExecTimeout: 120000, appium:app: D:\iTouchNurseApp\newnursea..., appium:appActivity: com.itouchnurseapps.MainAct..., appium:appPackage: com.itouchnurseapps, appium:autoGrantPermissions: true, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {adbExecTimeout: 120000, app: D:\iTouchNurseApp\newnursea..., autoGrantPermissions: true, automationName: UiAutomator2, deviceName: emulator-5554, disableWindowAnimation: true, ignoreHiddenApiPolicyError: true, newCommandTimeout: 600, noReset: false, platformName: ANDROID, skipDeviceInitialization: false, skipServerInstallation: false, udid: emulator-5554, uiautomator2ServerInstallTimeout: 120000, uiautomator2ServerLaunchTimeout: 120000, waitForIdleTimeout: 10000}, appium:deviceApiLevel: 33, appium:deviceManufacturer: Google, appium:deviceModel: sdk_gphone64_x86_64, appium:deviceName: emulator-5554, appium:deviceScreenDensity: 420, appium:deviceScreenSize: 1080x2400, appium:deviceUDID: emulator-5554, appium:disableWindowAnimation: true, appium:ignoreHiddenApiPolicyError: true, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 600, appium:noReset: false, appium:pixelRatio: 2.625, appium:platformVersion: 13, appium:skipDeviceInitialization: false, appium:skipServerInstallation: false, appium:statBarHeight: 63, appium:takesScreenshot: true, appium:udid: emulator-5554, appium:uiautomator2ServerInstallTimeout: 120000, appium:uiautomator2ServerLaunchTimeout: 120000, appium:viewportRect: {height: 2337, left: 0, top: 63, width: 1080}, appium:waitForIdleTimeout: 10000, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Session ID: 01ef0b93-a0f1-44a4-a897-be039e83d505
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
-	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
-	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:237)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
-	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:475)
-	at tests.NurseLoginTest.testValidLogin(NurseLoginTest.java:29)
+Caused by: java.lang.ClassNotFoundException: Pages.deviceutils
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520)
+	... 25 more
+</pre></div><a href='#' onClick='toggleBox("stack-trace1090541608", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1090541608'><pre>java.lang.NoClassDefFoundError: Pages/deviceutils
+	at Pages.BaseClass.setup(BaseClass.java:32)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
 	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:741)
-	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:657)
+	at org.testng.TestRunner.beforeRun(TestRunner.java:646)
+	at org.testng.TestRunner.run(TestRunner.java:612)
 	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
 	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
 	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
@@ -174,9 +226,14 @@ Session ID: 01ef0b93-a0f1-44a4-a897-be039e83d505
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.ClassNotFoundException: Pages.deviceutils
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:520)
+	... 25 more
 </pre></div></td>
 <td>0</td>
-<td>tests.NurseLoginTest@43c1b556</td></tr>
+<td>tests.NurseLoginTest@63475ace</td></tr>
 </table><p>
 </body>
 </html>

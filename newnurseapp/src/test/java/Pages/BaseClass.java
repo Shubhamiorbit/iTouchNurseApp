@@ -30,10 +30,10 @@ public class BaseClass {
 			extent = new ExtentReports();
 			extent.attachReporter(spark);
 			Pages.deviceutils deviceutils = new deviceutils();
-			File file = new File("D:\\iTouchNurseApp\\newnurseapp\\Apps\\iTouch-NurseApp-release.apk");
+			File file = new File("C:\\Users\\Adesh S\\Downloads\\OneDrive_1_7-5-2026\\iTouch-NurseAppv28-release.apk");
 			System.out.println(file.exists());
 			
-			File app = new File("D:\\iTouchNurseApp\\newnurseapp\\Apps\\iTouch-NurseApp-release.apk");
+			File app = new File("C:\\Users\\Adesh S\\Downloads\\OneDrive_1_7-5-2026\\iTouch-NurseAppv28-release.apk");
 			UiAutomator2Options options = new UiAutomator2Options();
 			
 			String deviceName = System.getProperty("deviceName");

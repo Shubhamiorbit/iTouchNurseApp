@@ -3,6 +3,13 @@
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
     <classes>
+      <class name="tests.NurseLoginTest">
+        <methods>
+          <include name="testValidLogin"/>
+          <include name="initPage"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.NurseLoginTest -->
       <class name="tests.AdmissionPatientTest">
         <methods>
           <include name="admissionpatient"/>
@@ -10,6 +17,13 @@
           <include name="setup"/>
         </methods>
       </class> <!-- tests.AdmissionPatientTest -->
+      <class name="tests.OTPTestNurse">
+        <methods>
+          <include name="initTestReport"/>
+          <include name="enterOTPTest"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- tests.OTPTestNurse -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
